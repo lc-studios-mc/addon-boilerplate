@@ -1,0 +1,21 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "Please run: node scripts/setup.js",
+		"name": "Add-On Boilerplate",
+		"uuid": "",
+		"version": [0, 1, 0],
+		"min_engine_version": [1, 26, 70]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "",
+			"version": [0, 1, 0]
+		}
+	],
+	"capabilities": ["pbr"],
+	"metadata": {
+		"product_type": "addon"
+	}
+}

@@ -1,0 +1,33 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "Please run: node scripts/setup.js",
+		"name": "Add-On Boilerplate",
+		"uuid": "",
+		"version": [0, 1, 0],
+		"min_engine_version": [1, 26, 70]
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "",
+			"version": [0, 1, 0]
+		},
+		{
+			"type": "script",
+			"uuid": "",
+			"version": [0, 1, 0],
+			"language": "javascript",
+			"entry": "scripts/main.js"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		}
+	],
+	"metadata": {
+		"product_type": "addon"
+	}
+}

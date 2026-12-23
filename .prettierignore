@@ -1,0 +1,4 @@
+LICENSE
+package-lock.json
+*.animation.json
+*.geo.json
