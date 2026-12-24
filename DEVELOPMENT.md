@@ -40,3 +40,9 @@ Format the code:
 ```sh
 npm run format
 ```
+
+Create a `.mcaddon` file in `dist`:
+
+```sh
+npm run pack
+```
