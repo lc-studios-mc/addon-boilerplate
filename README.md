@@ -2,6 +2,12 @@
 
 Template repository for Minecraft Bedrock add-ons.
 
+## Philosophy
+
+- **Minimal:** only the essentials.
+- **No build step:** the game loads your files directly through [symlinks](#link).
+- **Plain JavaScript:** scripts are type-checked through JSDoc, with no TypeScript to compile.
+
 ## Getting Started
 
 ### Prerequisites
