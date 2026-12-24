@@ -5,7 +5,7 @@ Template repository for Minecraft Bedrock add-ons.
 ## Philosophy
 
 - **Minimal:** only the essentials.
-- **No build step:** the game loads your files directly through [symlinks](#link).
+- **No build step:** the game loads your files directly through [symlinks](DEVELOPMENT.md#setup).
 - **Plain JavaScript:** scripts are type-checked through JSDoc, with no TypeScript to compile.
 
 ## Getting Started
@@ -28,21 +28,8 @@ The setup script asks for basic project info and applies it to the project files
 node scripts/setup.js
 ```
 
-### Link
+### Next Steps
 
-Linking creates symlinks to your packs in the game's `com.mojang` folder, so the game always sees
-your latest edits.
-
-1. Create a `.env` file in the project folder with the path to your `com.mojang` folder:
-
-   ```env
-   COM_MOJANG="/path/to/com.mojang"
-   ```
-
-2. Link the packs:
-
-   ```sh
-   npm run link
-   ```
-
-To remove the links, run `npm run unlink`.
+See [DEVELOPMENT.md](DEVELOPMENT.md) to link the packs to the game and start developing. It's
+written to be kept in your project (if you want), while this README is meant to be replaced with
+your own.
