@@ -16,9 +16,13 @@ Template repository for Minecraft Bedrock add-ons.
 
 ### Download
 
-1. On the GitHub page, click **Code > Download ZIP**.
-2. Extract the ZIP.
-3. Open a terminal in the extracted folder.
+Either:
+
+- Click **Code > Download ZIP** on the GitHub page, then extract the ZIP.
+- Click **Use this template > Create a new repository** on the GitHub page, then clone your new
+  repository.
+
+Then open a terminal in the project folder.
 
 ### Setup
 
