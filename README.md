@@ -2,17 +2,19 @@
 
 Template repository for Minecraft Bedrock add-ons.
 
-## Prerequisites
+## Getting Started
+
+### Prerequisites
 
 - Node.js 24+
 
-## Download
+### Download
 
 1. On the GitHub page, click **Code > Download ZIP**.
 2. Extract the ZIP.
 3. Open a terminal in the extracted folder.
 
-## Setup
+### Setup
 
 The setup script asks for basic project info and applies it to the project files.
 
